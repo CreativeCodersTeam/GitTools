@@ -9,6 +9,8 @@
 
     <ItemGroup>
         <PackageReference Include="CreativeCoders.CakeBuild"/>
+        <PackageReference Include="CreativeCoders.Core" />
+        <PackageReference Include="Microsoft.Extensions.DependencyInjection" VersionOverride="11.0.1" />
     </ItemGroup>
 
 </Project>
